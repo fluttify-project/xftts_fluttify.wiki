@@ -1,0 +1,14 @@
+## 讯飞语音合成
+- [Home](https://github.com/fluttify-project/xftts_fluttify/wiki)
+## 接口使用
+- [初始化](https://github.com/fluttify-project/xftts_fluttify/wiki/%E5%88%9D%E5%A7%8B%E5%8C%96)
+- [创建合成器对象](https://github.com/fluttify-project/xftts_fluttify/wiki/%E5%88%9B%E5%BB%BA%E5%90%88%E6%88%90%E5%99%A8%E5%AF%B9%E8%B1%A1)
+- [开始语音](https://github.com/fluttify-project/xftts_fluttify/wiki/%E5%BC%80%E5%A7%8B%E8%AF%AD%E9%9F%B3)
+- [暂停语音](https://github.com/fluttify-project/xftts_fluttify/wiki/%E6%9A%82%E5%81%9C%E8%AF%AD%E9%9F%B3)
+- [恢复语音](https://github.com/fluttify-project/xftts_fluttify/wiki/%E6%81%A2%E5%A4%8D%E8%AF%AD%E9%9F%B3)
+- [停止语音](https://github.com/fluttify-project/xftts_fluttify/wiki/%E5%81%9C%E6%AD%A2%E8%AF%AD%E9%9F%B3)
+- [释放资源](https://github.com/fluttify-project/xftts_fluttify/wiki/%E9%87%8A%E6%94%BE%E8%B5%84%E6%BA%90)
+## 常见问题
+- [Android](https://github.com/fluttify-project/xftts_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+- [iOS](https://github.com/fluttify-project/xftts_fluttify/wiki/%E5%B8%B8%E8%A7%81%E9%97%AE%E9%A2%98)
+## 关于Fluttify
